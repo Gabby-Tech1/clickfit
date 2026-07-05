@@ -1,0 +1,16 @@
+{
+  "name": "click-fit",
+  "version": "1.0.0",
+  "description": "Click Fit - a sport & fitness one page website with a Node.js image upload backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "author": "Gabriel Kwame Addo Quainoo",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "multer": "^2.0.0"
+  }
+}

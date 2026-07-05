@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Click Fit — Train Hard. Live Strong.</title>
+  <meta name="description" content="Click Fit — a modern sport & fitness club. Train hard, live strong." />
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  />
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"
+  />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="#home">
+        <i class="fa-solid fa-bolt"></i> CLICK<span>FIT</span>
+      </a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navMenu"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#classes">Classes</a></li>
+          <li class="nav-item"><a class="nav-link" href="#equipment">Equipment</a></li>
+          <li class="nav-item"><a class="nav-link" href="#stories">Stories</a></li>
+          <li class="nav-item"><a class="nav-link" href="#blog">Blog</a></li>
+        </ul>
+        <a href="/join" class="btn btn-brand ms-lg-3 broken-link">Join Now</a>
+      </div>
+    </div>
+  </nav>
+
+  <header id="home" class="hero d-flex align-items-center">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="row">
+        <div class="col-lg-8">
+          <p class="hero-kicker animate__animated animate__fadeInDown">
+            <i class="fa-solid fa-fire"></i> Welcome to Click Fit
+          </p>
+          <h1 class="hero-title">
+            TRAIN HARD.<br />
+            <span class="text-brand" id="typedText">LIVE STRONG.</span>
+          </h1>
+          <p class="hero-sub animate__animated animate__fadeInUp animate__delay-1s">
+            Push your limits with world-class coaching, modern equipment and a
+            community that never quits. Your strongest self starts with a single click.
+          </p>
+          <div class="hero-actions animate__animated animate__fadeInUp animate__delay-2s">
+            <a href="#classes" class="btn btn-brand btn-lg">Start Training</a>
+            <a href="#stats" class="btn btn-outline-light btn-lg">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <a href="#classes" class="scroll-down" aria-label="Scroll down">
+      <i class="fa-solid fa-chevron-down"></i>
+    </a>
+  </header>
+
+  <section id="classes" class="py-section">
+    <div class="container">
+      <div class="section-head text-center reveal">
+        <span class="section-tag">What we offer</span>
+        <h2 class="section-title">Our Fitness Classes</h2>
+        <p class="section-lead">
+          From heavy lifting to high-energy cardio, find the training style that
+          moves you.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3 reveal">
+          <article class="class-card">
+            <img class="class-img" src="https://images.unsplash.com/photo-1517344368193-41552b6ad3f5?auto=format&fit=crop&w=800&q=80" alt="Strength training" />
+            <div class="class-overlay"></div>
+            <div class="class-content">
+              <span class="class-icon"><i class="fa-solid fa-dumbbell"></i></span>
+              <h3>Strength</h3>
+              <div class="class-detail">
+                <p>Build raw power and lean muscle with guided strength programs.</p>
+                <div class="class-meta">
+                  <span><i class="fa-regular fa-clock"></i> 60 min</span>
+                  <span><i class="fa-solid fa-signal"></i> Advanced</span>
+                </div>
+                <a href="/classes/strength" class="class-link broken-link">View schedule <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-3 reveal" data-delay="120">
+          <article class="class-card">
+            <img class="class-img" src="https://images.unsplash.com/photo-1538805060514-97d9cc17730c?auto=format&fit=crop&w=800&q=80" alt="Cardio session" />
+            <div class="class-overlay"></div>
+            <div class="class-content">
+              <span class="class-icon"><i class="fa-solid fa-heart-pulse"></i></span>
+              <h3>Cardio</h3>
+              <div class="class-detail">
+                <p>Boost endurance and burn calories with high-energy sessions.</p>
+                <div class="class-meta">
+                  <span><i class="fa-regular fa-clock"></i> 45 min</span>
+                  <span><i class="fa-solid fa-signal"></i> Intermediate</span>
+                </div>
+                <a href="/classes/cardio" class="class-link broken-link">View schedule <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-3 reveal" data-delay="240">
+          <article class="class-card">
+            <img class="class-img" src="https://images.unsplash.com/photo-1533681904393-9ab6eee7e408?auto=format&fit=crop&w=800&q=80" alt="CrossFit workout" />
+            <div class="class-overlay"></div>
+            <div class="class-content">
+              <span class="class-icon"><i class="fa-solid fa-person-running"></i></span>
+              <h3>CrossFit</h3>
+              <div class="class-detail">
+                <p>Functional, full-body workouts that push every limit you have.</p>
+                <div class="class-meta">
+                  <span><i class="fa-regular fa-clock"></i> 50 min</span>
+                  <span><i class="fa-solid fa-signal"></i> Advanced</span>
+                </div>
+                <a href="/classes/crossfit" class="class-link broken-link">View schedule <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-3 reveal" data-delay="360">
+          <article class="class-card">
+            <img class="class-img" src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=80" alt="Yoga class" />
+            <div class="class-overlay"></div>
+            <div class="class-content">
+              <span class="class-icon"><i class="fa-solid fa-spa"></i></span>
+              <h3>Yoga</h3>
+              <div class="class-detail">
+                <p>Improve flexibility, balance and calm with mindful flow classes.</p>
+                <div class="class-meta">
+                  <span><i class="fa-regular fa-clock"></i> 55 min</span>
+                  <span><i class="fa-solid fa-signal"></i> All levels</span>
+                </div>
+                <a href="/classes/yoga" class="class-link broken-link">View schedule <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stats" class="stats-section">
+    <div class="stats-overlay"></div>
+    <div class="container position-relative">
+      <div class="row text-center g-4">
+        <div class="col-6 col-lg-3 reveal">
+          <div class="stat">
+            <div class="stat-num" data-count="1200">0</div>
+            <div class="stat-label">Active Members</div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3 reveal" data-delay="120">
+          <div class="stat">
+            <div class="stat-num" data-count="45">0</div>
+            <div class="stat-label">Expert Trainers</div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3 reveal" data-delay="240">
+          <div class="stat">
+            <div class="stat-num" data-count="80">0</div>
+            <div class="stat-label">Weekly Classes</div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3 reveal" data-delay="360">
+          <div class="stat">
+            <div class="stat-num" data-count="15">0</div>
+            <div class="stat-label">Years Experience</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="equipment" class="equipment-section py-section">
+    <div class="container">
+      <div class="section-head text-center reveal">
+        <span class="section-tag">Real-time Gear</span>
+        <h2 class="section-title">Gear Catalog</h2>
+        <p class="section-lead">
+          Live product data pulled straight from our inventory API. Search,
+          filter and browse the latest additions to the Click Fit gear lineup.
+        </p>
+      </div>
+
+      <div class="gear-toolbar" id="gearToolbar" hidden>
+        <div class="gear-search">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="gearSearch" placeholder="Search gear by name…" autocomplete="off" />
+        </div>
+        <div class="gear-filters" id="gearFilters"></div>
+      </div>
+      <p class="gear-count" id="gearCount"></p>
+
+      <div class="row g-4" id="equipmentGrid"></div>
+
+      <div class="gear-noresults" id="gearNoResults" hidden>
+        <i class="fa-solid fa-magnifying-glass-minus"></i>
+        <p>No gear matches your search. Try another term or filter.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="coaches" class="py-section coaches-section">
+    <div class="container">
+      <div class="section-head text-center reveal">
+        <span class="section-tag">Meet The Team</span>
+        <h2 class="section-title">Our Coaches</h2>
+        <p class="section-lead">
+          Certified experts who live and breathe fitness — ready to push you
+          past every limit you thought you had.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-sm-6 col-lg-3 reveal">
+          <div class="coach-card">
+            <div class="coach-photo">
+              <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&w=600&q=80" alt="Coach Marcus" />
+              <div class="coach-overlay"></div>
+              <div class="coach-socials">
+                <a href="/coach/marcus" class="broken-link"><i class="fa-brands fa-instagram"></i></a>
+                <a href="/coach/marcus" class="broken-link"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="/coach/marcus" class="broken-link"><i class="fa-brands fa-facebook-f"></i></a>
+              </div>
+            </div>
+            <div class="coach-info">
+              <span class="coach-tag">Head Coach</span>
+              <h3>Marcus Steele</h3>
+              <span class="coach-role">Strength &amp; Conditioning</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-3 reveal" data-delay="120">
+          <div class="coach-card">
+            <div class="coach-photo">
+              <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=600&q=80" alt="Coach Elena" />
+              <div class="coach-overlay"></div>
+              <div class="coach-socials">
+                <a href="/coach/elena" class="broken-link"><i class="fa-brands fa-instagram"></i></a>
+                <a href="/coach/elena" class="broken-link"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="/coach/elena" class="broken-link"><i class="fa-brands fa-facebook-f"></i></a>
+              </div>
+            </div>
+            <div class="coach-info">
+              <span class="coach-tag">Trainer</span>
+              <h3>Elena Vasquez</h3>
+              <span class="coach-role">Yoga &amp; Mobility</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-3 reveal" data-delay="240">
+          <div class="coach-card">
+            <div class="coach-photo">
+              <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=600&q=80" alt="Coach Diego" />
+              <div class="coach-overlay"></div>
+              <div class="coach-socials">
+                <a href="/coach/diego" class="broken-link"><i class="fa-brands fa-instagram"></i></a>
+                <a href="/coach/diego" class="broken-link"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="/coach/diego" class="broken-link"><i class="fa-brands fa-facebook-f"></i></a>
+              </div>
+            </div>
+            <div class="coach-info">
+              <span class="coach-tag">Trainer</span>
+              <h3>Diego Martins</h3>
+              <span class="coach-role">CrossFit &amp; HIIT</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-3 reveal" data-delay="360">
+          <div class="coach-card">
+            <div class="coach-photo">
+              <img src="https://images.unsplash.com/photo-1550345332-09e3ac987658?auto=format&fit=crop&w=600&q=80" alt="Coach Aisha" />
+              <div class="coach-overlay"></div>
+              <div class="coach-socials">
+                <a href="/coach/aisha" class="broken-link"><i class="fa-brands fa-instagram"></i></a>
+                <a href="/coach/aisha" class="broken-link"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="/coach/aisha" class="broken-link"><i class="fa-brands fa-facebook-f"></i></a>
+              </div>
+            </div>
+            <div class="coach-info">
+              <span class="coach-tag">Trainer</span>
+              <h3>Aisha Bello</h3>
+              <span class="coach-role">Cardio &amp; Endurance</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="upload" class="upload-section py-section">
+    <div class="container">
+      <div class="section-head text-center reveal">
+        <span class="section-tag">Community gallery</span>
+        <h2 class="section-title">Share Your Progress</h2>
+        <p class="section-lead">
+          Drag & drop your training photos here, or click to browse. Images are
+          uploaded to our server.
+        </p>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-8 reveal">
+          <!-- Drop zone -->
+          <div id="dropZone" class="drop-zone">
+            <input type="file" id="fileInput" accept="image/*" multiple hidden />
+            <div class="drop-zone-inner">
+              <i class="fa-solid fa-cloud-arrow-up drop-icon"></i>
+              <p class="drop-title">Drag & drop images here</p>
+              <p class="drop-or">or <span class="drop-browse">click to browse</span></p>
+              <small class="text-muted">PNG, JPG, GIF up to 8 MB each</small>
+            </div>
+          </div>
+
+          <div id="uploadStatus" class="upload-status mt-3"></div>
+
+          <div id="previewGrid" class="preview-grid mt-4"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" class="py-section testimonial-section">
+    <div class="container">
+      <div class="section-head text-center reveal">
+        <span class="section-tag">Proven Results</span>
+        <h2 class="section-title">Member Stories</h2>
+        <p class="section-lead">
+          Real people, real transformations. Hear what our members say about
+          training at Click Fit.
+        </p>
+      </div>
+
+      <div class="owl-carousel owl-theme testimonial-carousel reveal">
+        <div class="testimonial-card">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="quote">
+            “Click Fit completely changed how I train. I've never felt stronger
+            or more motivated. The coaches actually care about your progress.”
+          </p>
+          <div class="author">
+            <img src="https://i.pravatar.cc/120?img=12" alt="Marcus Bell" />
+            <div>
+              <h5>Marcus Bell</h5>
+              <span>Lost 18kg in 6 months</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="quote">
+            “The energy in the CrossFit classes is unmatched. I show up tired and
+            leave feeling unstoppable. Best decision I ever made.”
+          </p>
+          <div class="author">
+            <img src="https://i.pravatar.cc/120?img=32" alt="Sofia Reyes" />
+            <div>
+              <h5>Sofia Reyes</h5>
+              <span>CrossFit member, 2 years</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="quote">
+            “From my first strength session I felt welcome. The programming is
+            smart and the results speak for themselves — I hit a 140kg deadlift!”
+          </p>
+          <div class="author">
+            <img src="https://i.pravatar.cc/120?img=68" alt="David Okonkwo" />
+            <div>
+              <h5>David Okonkwo</h5>
+              <span>Strength member, 1 year</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="quote">
+            “The yoga and recovery classes balance my heavy weeks perfectly.
+            Click Fit feels like a community, not just a gym.”
+          </p>
+          <div class="author">
+            <img src="https://i.pravatar.cc/120?img=47" alt="Amara Johnson" />
+            <div>
+              <h5>Amara Johnson</h5>
+              <span>Yoga &amp; strength member</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="blog" class="py-section blog-section">
+    <div class="container">
+      <div class="section-head text-center reveal">
+        <span class="section-tag">Latest News &amp; Updates</span>
+        <h2 class="section-title">Our Blog</h2>
+        <p class="section-lead">
+          Training tips, nutrition guides and stories from the Click Fit floor.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4 reveal">
+          <article class="blog-card">
+            <a href="/blog/nutrition" class="blog-thumb broken-link">
+              <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=80" alt="Nutrition" />
+              <span class="blog-cat">Nutrition</span>
+            </a>
+            <div class="blog-body">
+              <div class="blog-meta"><i class="fa-regular fa-calendar"></i> Jun 28, 2026 &middot; 5 min read</div>
+              <h3>5 Pre-Workout Meals That Actually Fuel Performance</h3>
+              <p>What you eat before training matters more than you think. Here's how to time your fuel for peak output.</p>
+              <a href="/blog/nutrition" class="blog-more broken-link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4 reveal" data-delay="120">
+          <article class="blog-card">
+            <a href="/blog/running" class="blog-thumb broken-link">
+              <img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=800&q=80" alt="Cardio" />
+              <span class="blog-cat">Cardio</span>
+            </a>
+            <div class="blog-body">
+              <div class="blog-meta"><i class="fa-regular fa-calendar"></i> Jun 21, 2026 &middot; 4 min read</div>
+              <h3>Build Endurance Without Burning Out Your Legs</h3>
+              <p>Smart cardio isn't about going harder every time. Learn how to structure your week for lasting stamina.</p>
+              <a href="/blog/running" class="blog-more broken-link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4 reveal" data-delay="240">
+          <article class="blog-card">
+            <a href="/blog/strength" class="blog-thumb broken-link">
+              <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?auto=format&fit=crop&w=800&q=80" alt="Strength" />
+              <span class="blog-cat">Strength</span>
+            </a>
+            <div class="blog-body">
+              <div class="blog-meta"><i class="fa-regular fa-calendar"></i> Jun 14, 2026 &middot; 6 min read</div>
+              <h3>The Beginner's Guide to Progressive Overload</h3>
+              <p>The single most important principle for building strength — explained simply, with a plan you can start today.</p>
+              <a href="/blog/strength" class="blog-more broken-link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cta" class="cta-section">
+    <div class="cta-bg"></div>
+    <div class="cta-glow"></div>
+
+    <div class="cta-marquee" aria-hidden="true">
+      <div class="cta-track cta-track--left">
+        <span>Be Unstoppable</span><em>&#9733;</em>
+        <span>Be Unstoppable</span><em>&#9733;</em>
+        <span>Be Unstoppable</span><em>&#9733;</em>
+        <span>Be Unstoppable</span><em>&#9733;</em>
+      </div>
+    </div>
+    <div class="cta-marquee cta-marquee--bottom" aria-hidden="true">
+      <div class="cta-track cta-track--right">
+        <span>No Excuses</span><em>&#9733;</em>
+        <span>No Excuses</span><em>&#9733;</em>
+        <span>No Excuses</span><em>&#9733;</em>
+        <span>No Excuses</span><em>&#9733;</em>
+      </div>
+    </div>
+
+    <div class="container cta-content">
+      <div class="cta-card reveal">
+        <span class="section-tag">No Commitment</span>
+        <h2 class="cta-title">Ready To Become<br /><span class="text-brand">Unstoppable?</span></h2>
+        <p class="cta-sub">
+          Start your free week today. Cancel any time. No credit card, no
+          pressure — just results.
+        </p>
+        <form class="cta-form broken-link-form">
+          <input type="text" class="cta-input" placeholder="Your name" />
+          <input type="email" class="cta-input" placeholder="Your email address" />
+          <button type="submit" class="cta-btn">
+            Claim Your Free Week <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </form>
+        <div class="cta-trust">
+          <span><i class="fa-solid fa-circle-check"></i> No credit card</span>
+          <span><i class="fa-solid fa-circle-check"></i> Cancel anytime</span>
+          <span><i class="fa-solid fa-circle-check"></i> 1,200+ members</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span class="footer-accent"></span>
+
+    <div class="container">
+      <!-- Newsletter banner -->
+      <div class="footer-news reveal">
+        <div class="footer-news-text">
+          <h3>Join the Click Fit newsletter</h3>
+          <p>
+            Weekly training tips, member-only offers and event invites — straight
+            to your inbox.
+          </p>
+        </div>
+        <form class="footer-subscribe broken-link-form">
+          <input type="email" placeholder="Enter your email address" aria-label="Email address" />
+          <button type="submit"><i class="fa-solid fa-paper-plane"></i> Subscribe</button>
+        </form>
+      </div>
+
+      <div class="row gy-5 footer-main">
+        <div class="col-lg-4">
+          <a class="navbar-brand footer-brand" href="#home">
+            <i class="fa-solid fa-bolt"></i> CLICK<span>FIT</span>
+          </a>
+          <p class="footer-about text-muted-2">
+            Train hard, live strong. The modern fitness club built for people who
+            never settle.
+          </p>
+          <ul class="footer-contact">
+            <li><i class="fa-solid fa-location-dot"></i> 12 Iron Street, Accra, Ghana</li>
+            <li><a href="tel:+233200000000" class="broken-link"><i class="fa-solid fa-phone"></i> +233 20 000 0000</a></li>
+            <li><a href="mailto:hello@clickfit.com" class="broken-link"><i class="fa-solid fa-envelope"></i> hello@clickfit.com</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h5>Explore</h5>
+          <ul class="footer-links">
+            <li><a href="#classes">Classes</a></li>
+            <li><a href="#equipment">Equipment</a></li>
+            <li><a href="#coaches">Coaches</a></li>
+            <li><a href="#stories">Stories</a></li>
+            <li><a href="#blog">Blog</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h5>Company</h5>
+          <ul class="footer-links">
+            <li><a href="/about" class="broken-link">About Us</a></li>
+            <li><a href="/careers" class="broken-link">Careers</a></li>
+            <li><a href="/contact" class="broken-link">Contact</a></li>
+            <li><a href="/faq" class="broken-link">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4">
+          <h5>Opening Hours</h5>
+          <ul class="footer-hours">
+            <li><span>Mon – Fri</span><span>5:00 – 23:00</span></li>
+            <li><span>Saturday</span><span>7:00 – 21:00</span></li>
+            <li><span>Sunday</span><span>8:00 – 18:00</span></li>
+          </ul>
+          <div class="social mt-4">
+            <a href="/facebook" class="broken-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="/instagram" class="broken-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="/twitter" class="broken-link" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="/youtube" class="broken-link" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-watermark" aria-hidden="true">CLICKFIT</div>
+
+      <div class="footer-bottom">
+        <p class="mb-0 text-muted-2">
+          &copy; <span id="year"></span> Click Fit. All rights reserved.
+        </p>
+        <ul class="footer-legal">
+          <li><a href="/privacy" class="broken-link">Privacy</a></li>
+          <li><a href="/terms" class="broken-link">Terms</a></li>
+          <li><a href="/cookies" class="broken-link">Cookies</a></li>
+        </ul>
+        <a href="#home" class="back-to-top" aria-label="Back to top">
+          <i class="fa-solid fa-arrow-up"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
